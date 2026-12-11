@@ -1,4 +1,4 @@
-## Hi there 👋
+## 👾
 
 <!--
 **rajasi-png/rajasi-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,4 +14,6 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+[![ASCII avatar](https://github-readme-insight-terminal-asci.vercel.app/svg/ascii?user=rajasi-png&theme=mac&color=1)](https://github-readme-insight-terminal-asci.vercel.app/)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=rajasi-png&langs_count=4&theme=nightowl)](https://github-stats-extended.vercel.app/api/top-langs?username=rajasi-png&langs_count=4&theme=nightowl)
