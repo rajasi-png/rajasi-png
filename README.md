@@ -17,3 +17,4 @@ Here are some ideas to get you started:
 
 [![ASCII avatar](https://github-readme-insight-terminal-asci.vercel.app/svg/ascii?user=rajasi-png&theme=mac&color=1)](https://github-readme-insight-terminal-asci.vercel.app/)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=rajasi-png&langs_count=4&theme=nightowl)](https://github-stats-extended.vercel.app/api/top-langs?username=rajasi-png&langs_count=4&theme=nightowl)
+[![GitHub dashboard](https://github-readme-insight-terminal-asci.vercel.app/svg/dashboard?user=rajasi-png&theme=mac)](https://github-readme-insight-terminal-asci.vercel.app/)
